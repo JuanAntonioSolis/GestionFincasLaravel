@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Resources\TiposCultivoResource;
 use App\Models\TipoCultivo;
 use Illuminate\Http\Request;
 
@@ -16,5 +17,11 @@ class TiposCultivoController extends Controller
         })->get();
 
         return view('tipos_cultivo.index', compact('tipos_cultivo', 'ciclo_filtro'));
+    }
+
+    ///API////
+    public function apiGetTiposCultivo(){
+        return TiposCultivoResource::collection(TipoCultivo::all());
+
     }
 }
