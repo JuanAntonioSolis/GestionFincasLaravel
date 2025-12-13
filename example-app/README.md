@@ -65,7 +65,8 @@ No he conseguido hacer esto, llevo toda la tarde :(
 No me migra los usuarios porque no tengo seeder, y no he conseguido hacerlos bien.   
 Además al registrar usuarios no me coge las ids bien, y no muestra las fincas ni nada  
 Te adjunto un vídeo de la app funcionando en local... lo siento  
-La app está desplegada en EC2 pero sin usuarios, los demás datos si los tiene
+La app está desplegada en EC2 pero sin usuarios, los demás datos si los tiene  
+Por si acaso, aquí hay algunos usuarios:
 
 ### User 1
 - **Email:** juan@gmail.com
